@@ -137,6 +137,14 @@ p{margin:0}
 
 /* formacion (light band) */
 .light{background:var(--w);color:var(--k0)}
+.campus{margin:clamp(48px,7vw,96px) 0 0}
+.campus .cf{position:relative;overflow:hidden;border-radius:4px;aspect-ratio:16/9;background:#d8d7d3}
+.campus img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;display:block}
+.campus .col{opacity:0;transition:opacity .7s ease}
+.campus:hover .col{opacity:1}
+.campus figcaption{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:14px;font-size:13px;color:#666}
+.campus figcaption svg{width:42px;flex:none;color:var(--k0)}
+@media(max-width:760px){.campus .cf{aspect-ratio:4/3}}
 .light .lbl{color:#666}
 .edu{border-top:1px solid #cfcfcb}
 .edu article{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr);gap:clamp(16px,4vw,60px);padding:clamp(26px,3.5vw,44px) 0;border-bottom:1px solid #cfcfcb}
@@ -374,6 +382,10 @@ footer a:hover{color:var(--w)}
         </div>
       </article>
     </div>
+    <figure class="campus">
+      <div class="cf"><img src="/facultad-derecho-uba.jpg" alt="Edificio de la Facultad de Derecho de la Universidad de Buenos Aires" width="1207" height="752" loading="lazy" decoding="async"><img class="col" src="/facultad-derecho-uba-color.jpg" alt="" width="1207" height="752" loading="lazy" decoding="async"></div>
+      <figcaption><span>Facultad de Derecho · Universidad de Buenos Aires</span><svg viewBox="0 290 1290 700" aria-hidden="true"><use href="#logo"/></svg></figcaption>
+    </figure>
   </div>
 </section>
 
@@ -602,6 +614,10 @@ if (!motion) {
       if (Math.abs(d) < 6) return;
       head.classList.toggle('up', d > 0 && y > 160 && !menu.classList.contains('open'));
       last = y; }, { passive: true }); }
+
+  /* foto de la facultad: se descubre y se mueve apenas con el scroll */
+  gsap.fromTo('.campus .cf', { clipPath: 'inset(12% 8% 12% 8%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none', scrollTrigger: { trigger: '.campus', start: 'top 92%', end: 'top 40%', scrub: 1 } });
+  gsap.fromTo('.campus img', { yPercent: -5 }, { yPercent: 5, ease: 'none', scrollTrigger: { trigger: '.campus', start: 'top bottom', end: 'bottom top', scrub: true } });
 
   /* materias: una palabra gigante a la vez */
   const areas = $('#areas'); areas.classList.add('pinmode');
