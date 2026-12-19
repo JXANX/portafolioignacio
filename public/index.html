@@ -163,7 +163,12 @@ p{margin:0}
 .row h3{font-size:clamp(30px,4vw,54px)}
 .row .org{margin-top:10px;color:var(--g3);font-size:15px}
 .row p{color:var(--g4);max-width:52ch}
-.row .yr{align-self:start;justify-self:start}
+.row .txt{display:grid;gap:12px}
+.row .txt p+p{color:var(--g3);font-size:15px}
+.row .fig{align-self:start;text-align:right;min-width:9em}
+.row .fig b{display:block;font:400 clamp(40px,4.6vw,64px)/1 var(--serif);color:var(--w)}
+.row .fig span{display:block;margin-top:8px;font-size:13px;color:var(--g3)}
+@media(max-width:820px){.row .fig{text-align:left}}
 @media(max-width:820px){.row{grid-template-columns:1fr}.row:hover{padding-inline:0}}
 .certs{margin-top:clamp(64px,9vw,120px)}
 .certs h3{font-size:clamp(28px,3.4vw,44px);margin-bottom:28px}
@@ -366,12 +371,14 @@ footer a:hover{color:var(--w)}
     <p class="lbl">Reconocimientos</p>
     <div class="rows">
       <article class="row">
-        <div><h3>Delegado Premiado</h3><p class="org">Modelos de Naciones Unidas</p></div>
-        <p>Integré delegaciones distinguidas representando a distintos países: investigación de la posición de cada Estado, argumentación formal y negociación de consensos con otras delegaciones.</p>
+        <div><h3>Delegado premiado</h3><p class="org">Modelo de Naciones Unidas · escuela secundaria, 4.º y 5.º año</p></div>
+        <div class="txt"><p>Con Egipto, en dupla y en modalidad virtual, quedamos en el 5.º puesto entre más de 40 delegaciones y ganamos el premio a mejor trabajo en bloque. Al año siguiente representé a Estonia, y en otras ediciones a Yemen e India.</p><p>Discursos, anteproyectos de resolución, enmiendas y mociones en Asamblea General y en trabajo en bloques por continente.</p></div>
+        <p class="fig"><b>5.º</b><span>entre más de 40 delegaciones</span></p>
       </article>
       <article class="row">
-        <div><h3>Redacción reconocida</h3><p class="org">Competencias de coherencia y redacción · Banco Itaú</p></div>
-        <p>Textos evaluados por jurados profesionales según originalidad, estilo, estructura y cumplimiento de consignas.</p>
+        <div><h3>Redacción reconocida</h3><p class="org">Competencia de coherencia y redacción · Banco Itaú</p></div>
+        <div class="txt"><p>Siempre me interesó escribir. Participé en una competencia abierta, con convocatoria en varios países de la región, y mis textos fueron reconocidos por jurados profesionales que evaluaban originalidad, estilo, estructura y cumplimiento de consignas.</p></div>
+        <p class="fig"><b>Regional</b><span>convocatoria en varios países</span></p>
       </article>
     </div>
     <div class="certs">
