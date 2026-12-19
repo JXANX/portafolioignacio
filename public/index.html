@@ -116,6 +116,9 @@ p{margin:0}
 .facts div:last-child{border-bottom:1px solid var(--g1)}
 .facts dt{color:var(--g3);font-size:14px}
 .facts dd{margin:0}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,6vw,90px);margin-top:clamp(56px,8vw,110px);padding-top:clamp(28px,4vw,44px);border-top:1px solid var(--g1)}
+.why p:last-child{font:400 clamp(20px,2vw,27px)/1.45 var(--serif);color:var(--g4);max-width:38ch;margin:0}
+@media(max-width:820px){.why{grid-template-columns:1fr;gap:16px}}
 @media(max-width:760px){.pgrid{grid-template-columns:1fr}.photo{max-width:340px}.facts div{grid-template-columns:1fr;gap:2px}}
 
 /* cifras */
@@ -258,6 +261,7 @@ footer a:hover{color:var(--w)}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.8 6.5 12 13l8.2-6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.9L3.5 20.5l4.2-1.1A8.5 8.5 0 1 0 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.2 8.6c.3-.6.6-.6.9-.6h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c-.1.1-.1.3 0 .5.6 1 1.4 1.8 2.5 2.4.2.1.4.1.5 0l.6-.6c.2-.2.4-.2.6-.1l1.4.7c.2.1.3.3.3.5v.5c0 .4-.2.8-.6 1-1 .5-2.3.4-3.9-.5-1.6-.9-2.8-2.3-3.4-3.8-.4-1-.3-1.8.1-2.6z" fill="currentColor"/></symbol>
   <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8" cy="8" r="1.25" fill="currentColor"/><path d="M8 11v6M12 17v-6M12 13.6c0-1.6 1-2.6 2.4-2.6S16.6 12 16.6 13.6V17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
 </svg>
 
@@ -288,7 +292,7 @@ footer a:hover{color:var(--w)}
     <a href="#aptitudes"><span>Aptitudes</span></a>
     <a href="#contacto"><span>Contacto</span></a>
   </nav>
-  <div class="mfoot"><a href="/Hoja-de-vida-Juan-Ignacio-Giorgetti.pdf" target="_blank" rel="noopener">Hoja de vida (PDF)</a><a href="https://www.linkedin.com/in/juan-ignacio-giorgetti-134926444" target="_blank" rel="noopener">LinkedIn</a><span>giorgettinacho@gmail.com</span></div>
+  <div class="mfoot"><a href="/Hoja-de-vida-Juan-Ignacio-Giorgetti.pdf" target="_blank" rel="noopener">Hoja de vida (PDF)</a><a href="https://www.linkedin.com/in/juan-ignacio-giorgetti-134926444" target="_blank" rel="noopener">LinkedIn</a><a href="https://wa.me/5492257504663?text=Hola%20Juan%20Ignacio%2C%20vi%20tu%20portafolio%20y%20quer%C3%ADa%20contactarte." target="_blank" rel="noopener">WhatsApp</a><span>giorgettinacho@gmail.com</span></div>
   <svg class="mmark" viewBox="0 290 1290 700" aria-hidden="true"><use href="#logo"/></svg>
 </div>
 
@@ -331,11 +335,16 @@ footer a:hover{color:var(--w)}
       <figure class="photo"><img src="/juan-ignacio-giorgetti.jpg" alt="Retrato de Juan Ignacio Giorgetti" width="400" height="400" loading="lazy" decoding="async"><img class="col" src="/juan-ignacio-giorgetti-color.jpg" alt="" aria-hidden="true" width="400" height="400" loading="lazy" decoding="async"><svg class="pm" viewBox="0 290 1290 700" aria-hidden="true"><use href="#logo"/></svg></figure>
       <dl class="facts">
         <div><dt>Puesto buscado</dt><dd>Asistente jurídico, pasante legal o paralegal</dd></div>
-        <div><dt>Ámbito</dt><dd>Estudio jurídico o área legal de empresa</dd></div>
+        <div><dt>Ámbito</dt><dd>Estudio jurídico, empresa, Poder Judicial u organismo público</dd></div>
         <div><dt>Fortalezas</dt><dd>Investigación de legislación y jurisprudencia, redacción y revisión de documentos, gestión documental y control de vencimientos</dd></div>
         <div><dt>Orientación</dt><dd>Derecho privado y empresarial (en definición)</dd></div>
-        <div><dt>Zona</dt><dd>Almirante Brown, Provincia de Buenos Aires</dd></div>
+        <div><dt>Idiomas</dt><dd>Inglés intermedio</dd></div>
+        <div><dt>Zona</dt><dd>Vivo en Almirante Brown. Puedo trabajar en CABA y el Gran Buenos Aires, en forma presencial, remota o híbrida</dd></div>
       </dl>
+    </div>
+    <div class="why">
+      <p class="lbl">Por qué Derecho</p>
+      <p>Siempre me interesaron la lectura y las ciencias sociales: la historia, la geografía y las materias de textos y autores, la filosofía incluida. Derecho me da la posibilidad de seguir cerca de todo eso que más me gustaba.</p>
     </div>
   </div>
 </section>
@@ -407,12 +416,12 @@ footer a:hover{color:var(--w)}
     <p class="lbl">Reconocimientos</p>
     <div class="rows">
       <article class="row">
-        <div><h3>Delegado premiado</h3><p class="org">Modelo de Naciones Unidas · Instituto Siglo XXI, 4.º y 5.º año</p></div>
-        <div class="txt"><p>Con Egipto, en dupla y en modalidad virtual, quedamos en el 5.º puesto entre más de 40 delegaciones y ganamos el premio a mejor trabajo en bloque. Al año siguiente representé a Estonia, y en otras ediciones a Yemen e India.</p><p>Organizado por el Instituto Siglo XXI, reúne a alumnos de escuelas públicas y privadas de toda la Costa. Discursos, anteproyectos de resolución, enmiendas y mociones en Asamblea General y en trabajo en bloques por continente.</p></div>
+        <div><h3>Mejor delegación en bloque</h3><p class="org">Modelo de Naciones Unidas · Instituto Siglo XXI · 2018 – 2022</p></div>
+        <div class="txt"><p>Con Egipto, en dupla y en modalidad virtual, quedamos en el 5.º puesto entre más de 40 delegaciones y nos dieron el premio a mejor delegación en bloque. Al año siguiente representé a Estonia, y en otras ediciones a Yemen e India.</p><p>Organizado por el Instituto Siglo XXI, reúne a alumnos de escuelas públicas y privadas de toda la Costa. Discursos, anteproyectos de resolución, enmiendas y mociones en Asamblea General y en trabajo en bloques por continente.</p></div>
         <p class="fig"><b>5.º</b><span>entre más de 40 delegaciones</span></p>
       </article>
       <article class="row">
-        <div><h3>Redacción reconocida</h3><p class="org">Competencia de coherencia y redacción · Banco Itaú</p></div>
+        <div><h3>Redacción reconocida</h3><p class="org">Competencia de coherencia y redacción · Banco Itaú · 2023</p></div>
         <div class="txt"><p>Siempre me interesó escribir. Participé en una competencia abierta, con convocatoria en varios países de la región, y mis textos fueron reconocidos por jurados profesionales que evaluaban originalidad, estilo, estructura y cumplimiento de consignas.</p></div>
         <p class="fig"><b>Regional</b><span>convocatoria en varios países</span></p>
       </article>
@@ -455,7 +464,7 @@ footer a:hover{color:var(--w)}
           <span class="cvh">Descargar PDF</span>
           <span class="cvf"><span>1 página · apta ATS</span><b>.pdf</b></span>
         </a>
-        <div class="ctas"><a class="btn" href="https://www.linkedin.com/in/juan-ignacio-giorgetti-134926444" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-in"/></svg>Ver LinkedIn</a></div>
+        <div class="ctas"><a class="btn" href="https://www.linkedin.com/in/juan-ignacio-giorgetti-134926444" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-in"/></svg>Ver LinkedIn</a><a class="btn" href="https://wa.me/5492257504663?text=Hola%20Juan%20Ignacio%2C%20vi%20tu%20portafolio%20y%20quer%C3%ADa%20contactarte." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></div>
       </div>
       <form id="cform" novalidate>
         <label for="c-nombre">Tu nombre<input id="c-nombre" name="nombre" autocomplete="name" required></label>
@@ -473,7 +482,7 @@ footer a:hover{color:var(--w)}
   <div class="wrap">
     <svg viewBox="0 290 1290 700" aria-hidden="true"><use href="#logo"/></svg>
     <span>Juan Ignacio Giorgetti · Estudiante de Abogacía, UBA</span>
-    <nav><a href="/Hoja-de-vida-Juan-Ignacio-Giorgetti.pdf" target="_blank" rel="noopener">CV</a><a class="lk" href="https://www.linkedin.com/in/juan-ignacio-giorgetti-134926444" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn</a><a class="lk" href="#contacto"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>Correo</a><a href="#inicio">Volver arriba</a></nav>
+    <nav><a href="/Hoja-de-vida-Juan-Ignacio-Giorgetti.pdf" target="_blank" rel="noopener">CV</a><a class="lk" href="https://www.linkedin.com/in/juan-ignacio-giorgetti-134926444" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn</a><a class="lk" href="#contacto"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>Correo</a><a class="lk" href="https://wa.me/5492257504663?text=Hola%20Juan%20Ignacio%2C%20vi%20tu%20portafolio%20y%20quer%C3%ADa%20contactarte." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a><a href="#inicio">Volver arriba</a></nav>
 
   </div>
 </footer>
