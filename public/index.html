@@ -88,13 +88,15 @@ p{margin:0}
 .door.l{left:0}.door.r{right:0}
 .mwrap{position:absolute;inset:0;z-index:6;display:grid;place-items:center;pointer-events:none}
 .mark{width:min(80vw,980px);color:var(--w);overflow:visible}
-.mname{position:absolute;left:0;right:0;bottom:15vh;z-index:7;text-align:center;font:400 clamp(15px,1.6vw,18px) var(--serif);letter-spacing:.02em;color:var(--g4)}
-.hint{position:absolute;left:0;right:0;bottom:5vh;z-index:7;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:13px;color:var(--g3)}
-.hint i{width:1px;height:42px;background:linear-gradient(var(--g3),transparent)}
-.skip{position:absolute;top:18px;right:var(--gut);z-index:8;font-size:14px;color:var(--g4);background:none;border:0;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.mname{position:absolute;left:0;right:0;bottom:9vh;z-index:7;text-align:center;font:400 clamp(15px,1.6vw,18px) var(--serif);letter-spacing:.02em;color:var(--g4)}
 
 /* perfil */
 #perfil{background:var(--k2)}
+#perfil .wrap{z-index:1}
+#perfil .disc{opacity:.55}
+.d3{width:min(48vw,560px);top:6%;right:-16%}
+.d4{width:min(30vw,320px);bottom:-8%;left:-10%}
+@media(max-width:760px){#perfil .disc{opacity:.35}}
 .statement{font:400 clamp(28px,4.3vw,60px)/1.16 var(--serif);max-width:22ch}
 .statement .wd{display:inline-block}
 .pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,6vw,90px);margin-top:clamp(56px,8vw,110px);align-items:end}
@@ -286,13 +288,13 @@ footer a:hover{color:var(--w)}
         <use class="u-ir" href="#p-ir"/><use class="u-zb" href="#p-zb"/>
       </svg>
     </div>
-    <div class="itx"><p class="mname">Juan Ignacio Giorgetti</p>
-    <div class="hint"><span>Desplazá para abrir</span><i></i></div></div>
+    <div class="itx"><p class="mname">Juan Ignacio Giorgetti</p></div>
   </div>
-  <button class="skip" id="skip">Saltar intro</button>
 </section>
 
 <section id="perfil" class="band">
+  <div class="disc d3" aria-hidden="true"></div>
+  <div class="disc d4" aria-hidden="true"></div>
   <div class="wrap">
     <p class="lbl">Perfil</p>
     <p class="statement" id="statement">Estudio Abogacía en la Universidad de Buenos Aires: curso 3.er año, con el 60 % de la carrera aprobado y promedio 8,41. Busco sumarme a un estudio jurídico o al área legal de una empresa.</p>
@@ -495,7 +497,6 @@ $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
 const motion = root.classList.contains('motion') && window.gsap && window.ScrollTrigger;
 if (!motion) {
   root.classList.remove('motion');
-  $('#skip').hidden = true;
 } else {
   gsap.registerPlugin(ScrollTrigger);
   if (window.Lenis) {
@@ -513,8 +514,7 @@ if (!motion) {
     .from(['.u-il', '.u-ir'], { scaleY: 0, transformOrigin: '50% 50%', duration: 1.3, ease, stagger: .08 }, .35)
     .from('.u-zt', { y: -90, opacity: 0, duration: 1.3, ease }, .55)
     .from('.u-zb', { y: 90, opacity: 0, duration: 1.3, ease }, .55)
-    .from('.mname', { opacity: 0, y: 14, duration: 1, ease: 'power3.out' }, 1.1)
-    .from('.hint', { opacity: 0, duration: 1 }, 1.4);
+    .from('.mname', { opacity: 0, y: 14, duration: 1, ease: 'power3.out' }, 1.1);
 
   /* apertura con scroll: las letras se abren hacia los costados */
   const mark = $('.mark');
@@ -527,7 +527,7 @@ if (!motion) {
     defaults: { ease: 'power2.inOut', duration: 1 },
     scrollTrigger: { trigger: '#inicio', start: 'top top', end: '+=150%', scrub: 1, pin: true, anticipatePin: 1, invalidateOnRefresh: true }
   });
-  open.to('.itx, .skip', { opacity: 0, duration: .2, ease: 'none' }, 0)
+  open.to('.itx', { opacity: 0, duration: .2, ease: 'none' }, 0)
     .to(mark, { scale: 1.06, duration: .3 }, 0)
     .to('.door.l', { xPercent: -101 }, .25)
     .to('.door.r', { xPercent: 101 }, .25)
@@ -540,11 +540,13 @@ if (!motion) {
     .fromTo('.hero-in > *', { y: 50, opacity: 0 }, { y: 0, opacity: 1, stagger: .06, duration: .5, ease: 'power3.out' }, .75)
     .fromTo('.hero .big', { opacity: 0, scale: .9 }, { opacity: 1, scale: 1, duration: .6 }, .7)
     .to('#head', { autoAlpha: 1, duration: .2 }, 1.1);
-  $('#skip').addEventListener('click', () => { const st = open.scrollTrigger; lenis ? lenis.scrollTo(st.end + 2) : scrollTo(0, st.end + 2); });
 
   /* discos y progreso */
   gsap.to('.d1', { rotate: 300, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 1 } });
   gsap.to('.d2', { rotate: -240, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 1 } });
+  gsap.fromTo('.d3', { rotate: -40, yPercent: 18 }, { rotate: 220, yPercent: -18, ease: 'none', scrollTrigger: { trigger: '#perfil', start: 'top bottom', end: 'bottom top', scrub: 1.2 } });
+  gsap.fromTo('.d4', { rotate: 60, yPercent: 25 }, { rotate: -160, yPercent: -10, ease: 'none', scrollTrigger: { trigger: '#perfil', start: 'top bottom', end: 'bottom top', scrub: 1.2 } });
+  gsap.from(['.d3', '.d4'], { scale: .6, opacity: 0, duration: 1.6, ease: 'expo.out', stagger: .15, scrollTrigger: { trigger: '#perfil', start: 'top 70%' } });
   gsap.to('.prog i', { scaleY: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: .3 } });
 
   /* perfil: palabra por palabra */
