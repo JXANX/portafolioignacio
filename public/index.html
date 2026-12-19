@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Juan Ignacio Giorgetti</title>
-<meta name="claude:search" content="Portafolio personal de un estudiante de Abogacía, en blanco, negro y grises. Se abre con un monograma serif que se parte hacia los costados al desplazarse y revela el sitio: perfil, cifras académicas, formación, materias, reconocimientos, aptitudes, acceso a la hoja de vida en PDF y un formulario de contacto por correo. Estilo de estudio jurídico editorial, con tipografía Bodoni y animaciones al hacer scroll.">
+<meta name="claude:search" content="Portafolio personal de un estudiante de Abogacía, en blanco, negro y grises. Incluye un retrato en blanco y negro. Se abre con un monograma serif que se parte hacia los costados al desplazarse y revela el sitio: perfil, cifras académicas, formación, materias, reconocimientos, aptitudes, acceso a la hoja de vida en PDF y un formulario de contacto por correo. Estilo de estudio jurídico editorial, con tipografía Bodoni y animaciones al hacer scroll.">
 <meta name="description" content="Estudiante de Abogacía en la Universidad de Buenos Aires. Perfil, formación, reconocimientos, hoja de vida y contacto.">
 <meta property="og:title" content="Juan Ignacio Giorgetti · Estudiante de Abogacía (UBA)">
 <meta property="og:description" content="Perfil, formación, reconocimientos, hoja de vida y contacto.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://portafolioignacio.pages.dev/juan-ignacio-giorgetti-color.jpg">
 <meta name="theme-color" content="#090909">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -98,9 +99,12 @@ p{margin:0}
 .statement{font:400 clamp(28px,4.3vw,60px)/1.16 var(--serif);max-width:22ch}
 .statement .wd{display:inline-block}
 .pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,6vw,90px);margin-top:clamp(56px,8vw,110px);align-items:end}
-.photo{aspect-ratio:4/5;border-radius:4px;background:linear-gradient(160deg,#2b2b2b,#151515);display:grid;place-items:center;position:relative;overflow:hidden}
-.photo svg{width:62%;color:#2f2f2f}
-.photo .tbd{position:absolute;left:16px;bottom:16px}
+.photo{margin:0;aspect-ratio:4/5;border-radius:4px;background:#151515;position:relative;overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%;display:block}
+.photo .col{opacity:0;transition:opacity .6s ease}
+.photo:hover .col{opacity:1}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(9,9,9,.55),transparent 45%);pointer-events:none}
+.photo .pm{position:absolute;left:18px;bottom:18px;width:64px;color:var(--w);z-index:1}
 .facts{display:grid;gap:0}
 .facts div{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--g1)}
 .facts div:last-child{border-bottom:1px solid var(--g1)}
@@ -289,7 +293,7 @@ footer a:hover{color:var(--w)}
     <p class="lbl">Perfil</p>
     <p class="statement" id="statement">Estudio Abogacía en la Universidad de Buenos Aires: curso 3.er año, con el 60 % de la carrera aprobado y promedio 8,41. Busco sumarme a un estudio jurídico o al área legal de una empresa.</p>
     <div class="pgrid">
-      <div class="photo"><svg viewBox="0 290 1290 700" aria-hidden="true"><use href="#logo"/></svg><span class="tbd">Foto profesional: pendiente</span></div>
+      <figure class="photo"><img src="/juan-ignacio-giorgetti.jpg" alt="Retrato de Juan Ignacio Giorgetti" width="400" height="400" loading="lazy" decoding="async"><img class="col" src="/juan-ignacio-giorgetti-color.jpg" alt="" aria-hidden="true" width="400" height="400" loading="lazy" decoding="async"><svg class="pm" viewBox="0 290 1290 700" aria-hidden="true"><use href="#logo"/></svg></figure>
       <dl class="facts">
         <div><dt>Puesto buscado</dt><dd>Asistente jurídico, pasante legal o paralegal</dd></div>
         <div><dt>Ámbito</dt><dd>Estudio jurídico o área legal de empresa</dd></div>
@@ -545,7 +549,7 @@ if (!motion) {
   st.innerHTML = st.textContent.split(' ').map(w => `<span class="wd">${w}</span>`).join(' ');
   gsap.fromTo('#statement .wd', { opacity: .22 }, { opacity: 1, stagger: .1, ease: 'none', scrollTrigger: { trigger: st, start: 'top 82%', end: 'bottom 50%', scrub: true } });
   gsap.from('.photo', { clipPath: 'inset(100% 0 0 0)', duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: '.photo', start: 'top 85%' } });
-  gsap.from('.photo svg', { scale: 1.25, duration: 1.8, ease: 'expo.out', scrollTrigger: { trigger: '.photo', start: 'top 85%' } });
+  gsap.from('.photo img', { scale: 1.2, duration: 1.8, ease: 'expo.out', scrollTrigger: { trigger: '.photo', start: 'top 85%' } });
   gsap.from('.facts div', { y: 24, opacity: 0, stagger: .07, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: '.facts', start: 'top 85%' } });
 
   /* cifras */
