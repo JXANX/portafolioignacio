@@ -99,8 +99,8 @@ p{margin:0}
 .statement{font:400 clamp(28px,4.3vw,60px)/1.16 var(--serif);max-width:22ch}
 .statement .wd{display:inline-block}
 .pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,6vw,90px);margin-top:clamp(56px,8vw,110px);align-items:end}
-.photo{margin:0;aspect-ratio:4/5;border-radius:4px;background:#151515;position:relative;overflow:hidden}
-.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%;display:block}
+.photo{margin:0;width:100%;max-width:400px;aspect-ratio:1;border-radius:4px;background:#151515;position:relative;overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .photo .col{opacity:0;transition:opacity .6s ease}
 .photo:hover .col{opacity:1}
 .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(9,9,9,.55),transparent 45%);pointer-events:none}
@@ -549,7 +549,6 @@ if (!motion) {
   st.innerHTML = st.textContent.split(' ').map(w => `<span class="wd">${w}</span>`).join(' ');
   gsap.fromTo('#statement .wd', { opacity: .22 }, { opacity: 1, stagger: .1, ease: 'none', scrollTrigger: { trigger: st, start: 'top 82%', end: 'bottom 50%', scrub: true } });
   gsap.from('.photo', { clipPath: 'inset(100% 0 0 0)', duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: '.photo', start: 'top 85%' } });
-  gsap.from('.photo img', { scale: 1.2, duration: 1.8, ease: 'expo.out', scrollTrigger: { trigger: '.photo', start: 'top 85%' } });
   gsap.from('.facts div', { y: 24, opacity: 0, stagger: .07, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: '.facts', start: 'top 85%' } });
 
   /* cifras */
