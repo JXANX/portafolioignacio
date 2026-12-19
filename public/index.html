@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Ignacio Giorgetti</title>
+<meta name="claude:search" content="Portafolio personal de un estudiante de Abogacía, en blanco, negro y grises. Se abre con un monograma serif que se parte hacia los costados al desplazarse y revela el sitio: perfil, cifras académicas, formación, materias, reconocimientos, aptitudes, acceso a la hoja de vida en PDF y un formulario de contacto por correo. Estilo de estudio jurídico editorial, con tipografía Bodoni y animaciones al hacer scroll.">
+<meta name="description" content="Estudiante de Abogacía en la Universidad de Buenos Aires. Perfil, formación, reconocimientos, hoja de vida y contacto.">
+<meta property="og:title" content="Juan Ignacio Giorgetti · Estudiante de Abogacía (UBA)">
+<meta property="og:description" content="Perfil, formación, reconocimientos, hoja de vida y contacto.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#090909">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion');
+</script>
+<style>
+:root{color-scheme:dark;--k0:#090909;--k1:#121212;--k2:#1c1c1c;--g1:#2a2a2a;--g2:#4d4d4d;--g3:#8a8a8a;--g4:#bcbcbc;--w:#f1f1ef;--serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--gut:max(5vw,16px)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--k2);color:var(--w);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+img,svg{max-width:100%}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.band{position:relative;padding:clamp(72px,11vw,160px) var(--gut);overflow:clip}
+.wrap{max-width:1240px;margin-inline:auto;position:relative}
+.lbl{display:flex;align-items:center;gap:14px;font-size:13px;color:var(--g3);margin-bottom:clamp(28px,4vw,48px)}
+.lbl::before{content:"";width:36px;height:1px;background:currentColor}
+.tbd{display:inline-block;font:500 13px/1.4 var(--sans);color:var(--g4);border:1px dashed var(--g2);border-radius:99px;padding:2px 10px;white-space:nowrap}
+.light .tbd{color:#555;border-color:#9a9a9a}
+:focus-visible{outline:2px solid var(--w);outline-offset:3px}
+.light :focus-visible{outline-color:var(--k0)}
+
+/* header */
+.head{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px var(--gut);pointer-events:none}
+.head>*{pointer-events:auto}
+.brand{mix-blend-mode:difference;display:flex;align-items:center;gap:12px;text-decoration:none;line-height:1.05;font:500 14px/1.1 var(--sans)}
+.brand svg{width:46px;height:auto;color:var(--w)}
+.brand span{display:block}
+.pill{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 18px 0 8px;border-radius:99px;border:1px solid rgba(255,255,255,.18);background:rgba(18,18,18,.55);backdrop-filter:blur(8px);color:var(--w);font:500 14px var(--sans);cursor:pointer}
+.pill b{width:28px;height:28px;border-radius:50%;background:var(--w);display:grid;place-items:center}
+.pill b::before{content:"";width:12px;height:5px;border-block:1.5px solid var(--k0)}
+.motion .head{opacity:0;visibility:hidden}
+.side{position:fixed;left:var(--gut);bottom:22px;z-index:40;display:flex;gap:22px;font-size:13px}
+.side a{text-decoration:none;color:var(--g4)}
+.side a:hover{color:var(--w)}
+.prog{position:fixed;right:10px;top:50%;translate:0 -50%;height:34vh;width:2px;background:rgba(255,255,255,.12);z-index:40}
+.prog i{position:absolute;inset:0;background:var(--w);transform-origin:top;transform:scaleY(0)}
+@media(max-width:899px){.side,.prog{display:none}}
+
+/* menu */
+.menu{position:fixed;inset:0;z-index:80;background:var(--k0);display:none;flex-direction:column;justify-content:center;padding:90px var(--gut) 40px}
+.menu.open{display:flex}
+.menu nav{display:grid;gap:clamp(4px,1vw,10px);max-width:1240px;width:100%;margin-inline:auto}
+.menu nav a{font:400 clamp(38px,7vw,88px)/1.05 var(--serif);text-decoration:none;color:var(--g3);overflow:hidden;display:block;transition:color .3s}
+.menu nav a span{display:inline-block}
+.menu nav a:hover{color:var(--w)}
+.menu .x{position:absolute;top:18px;right:var(--gut)}
+.menu .mmark{position:absolute;right:var(--gut);bottom:40px;width:min(30vw,260px);color:var(--g1)}
+.menu .mfoot{max-width:1240px;width:100%;margin:40px auto 0;display:flex;flex-wrap:wrap;gap:24px;color:var(--g4);font-size:14px}
+
+/* intro + hero */
+#inicio{position:relative;height:100vh;height:100svh;overflow:hidden;background:var(--k2)}
+.disc{position:absolute;width:min(44vw,440px);aspect-ratio:1;border-radius:50%;background:conic-gradient(from 20deg,#2b2b2b,#3b3b3b 22%,#242424 23%,#1f1f1f 48%,#343434 49%,#2e2e2e 74%,#191919 75%,#2b2b2b)}
+.d1{top:-18%;right:-12%}
+.d2{bottom:-20%;left:-14%}
+.hero{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:4vw;padding:110px var(--gut) 70px;max-width:1340px;margin-inline:auto}
+.hero .k{font-size:14px;color:var(--g4);margin-bottom:22px;display:flex;align-items:center;gap:14px}
+.hero .k::before{content:"";width:36px;height:1px;background:currentColor}
+.hero h1{font-size:clamp(44px,6.4vw,100px);line-height:.98}
+.hero h1 em{font-style:italic;color:var(--g4)}
+.hero .roles{margin-top:26px;font-size:clamp(16px,1.6vw,19px);color:var(--g4);max-width:36ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:99px;border:1px solid var(--w);font:500 15px var(--sans);text-decoration:none;color:var(--w);background:none;cursor:pointer;transition:background .3s,color .3s}
+.btn .ic{width:18px;height:18px}
+.btn:hover,.btn.fill{background:var(--w);color:var(--k0)}
+.btn.fill:hover{background:transparent;color:var(--w)}
+.hero .big{color:#343434;width:100%}
+@media(max-width:760px){.hero{grid-template-columns:1fr;align-content:end;gap:22px;padding-bottom:56px}.hero .big{order:-1;width:min(48%,260px)}}
+.doors{display:none}
+.motion .doors{display:block}
+.door{position:absolute;top:0;bottom:0;width:50.5%;background:var(--k0);z-index:5}
+.door.l{left:0}.door.r{right:0}
+.mwrap{position:absolute;inset:0;z-index:6;display:grid;place-items:center;pointer-events:none}
+.mark{width:min(80vw,980px);color:var(--w);overflow:visible}
+.mname{position:absolute;left:0;right:0;bottom:15vh;z-index:7;text-align:center;font:400 clamp(15px,1.6vw,18px) var(--serif);letter-spacing:.02em;color:var(--g4)}
+.hint{position:absolute;left:0;right:0;bottom:5vh;z-index:7;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:13px;color:var(--g3)}
+.hint i{width:1px;height:42px;background:linear-gradient(var(--g3),transparent)}
+.skip{position:absolute;top:18px;right:var(--gut);z-index:8;font-size:14px;color:var(--g4);background:none;border:0;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+
+/* perfil */
+#perfil{background:var(--k2)}
+.statement{font:400 clamp(28px,4.3vw,60px)/1.16 var(--serif);max-width:22ch}
+.statement .wd{display:inline-block}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,6vw,90px);margin-top:clamp(56px,8vw,110px);align-items:end}
+.photo{aspect-ratio:4/5;border-radius:4px;background:linear-gradient(160deg,#2b2b2b,#151515);display:grid;place-items:center;position:relative;overflow:hidden}
+.photo svg{width:62%;color:#2f2f2f}
+.photo .tbd{position:absolute;left:16px;bottom:16px}
+.facts{display:grid;gap:0}
+.facts div{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--g1)}
+.facts div:last-child{border-bottom:1px solid var(--g1)}
+.facts dt{color:var(--g3);font-size:14px}
+.facts dd{margin:0}
+@media(max-width:760px){.pgrid{grid-template-columns:1fr}.photo{max-width:340px}.facts div{grid-template-columns:1fr;gap:2px}}
+
+/* cifras */
+#cifras{background:var(--k0)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--g1)}
+.stat{padding:30px 22px 6px 0;border-right:1px solid var(--g1)}
+.stat+.stat{padding-left:22px}
+.stat:last-child{border-right:0}
+.stat b{display:block;font:400 clamp(52px,7.5vw,112px)/1 var(--serif);letter-spacing:-.02em}
+.stat b small{font-size:.45em;color:var(--g3);margin-left:4px}
+.stat span{display:block;margin-top:14px;color:var(--g4);font-size:15px;max-width:16ch}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(2){border-right:0}.stat:nth-child(3){padding-left:0}.stat:nth-child(n+3){border-top:1px solid var(--g1)}}
+.sec-title{font-size:clamp(40px,6.4vw,92px);margin-bottom:clamp(36px,5vw,64px)}
+
+/* rule with monogram */
+.rule{position:relative;height:clamp(90px,11vw,150px);background:var(--k0)}
+.rule i{position:absolute;left:var(--gut);right:var(--gut);top:50%;height:1px;background:var(--g2);transform-origin:center}
+.rule svg{position:absolute;left:50%;top:50%;width:58px;translate:-50% -50%;color:var(--g3);background:var(--k0);padding:0 10px;box-sizing:content-box}
+
+/* formacion (light band) */
+.light{background:var(--w);color:var(--k0)}
+.light .lbl{color:#666}
+.edu{border-top:1px solid #cfcfcb}
+.edu article{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr);gap:clamp(16px,4vw,60px);padding:clamp(26px,3.5vw,44px) 0;border-bottom:1px solid #cfcfcb}
+.edu time{color:#5a5a5a;font-size:15px;padding-top:8px}
+.edu h3{font-size:clamp(26px,3.2vw,42px)}
+.edu p{margin-top:10px;color:#3c3c3c;max-width:62ch}
+.meter{margin-top:22px;max-width:560px}
+.meter .tr{height:14px;background:#d9d9d5;position:relative}
+.meter .tr i{position:absolute;inset:0 40% 0 0;background:var(--k0);transform-origin:left}
+.meter .tk{display:flex;justify-content:space-between;font-size:13px;color:#5a5a5a;margin-top:8px}
+@media(max-width:700px){.edu article{grid-template-columns:1fr;gap:6px}.edu time{padding:0}}
+
+/* areas */
+#areas{background:var(--k2);padding-bottom:clamp(72px,11vw,160px)}
+.slides{display:grid;gap:clamp(36px,6vw,72px)}
+.slide .w{display:block;font:400 clamp(44px,10vw,168px)/.95 var(--serif);text-transform:uppercase;letter-spacing:-.01em;color:var(--w);overflow-wrap:anywhere}
+.slide .w.long{font-size:clamp(34px,7.4vw,128px)}
+.slide .s{display:flex;gap:16px;align-items:baseline;margin-top:14px;color:var(--g4);font-size:clamp(16px,1.5vw,19px)}
+.slide .s b{font:400 14px var(--sans);color:var(--g3)}
+.pinmode .slides{display:block;position:relative;height:min(58vh,520px)}
+.pinmode .slide{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center}
+.areas-note{margin-top:28px;color:var(--g3);font-size:14px}
+
+/* reconocimientos */
+#logros{background:var(--k0)}
+.rows{border-top:1px solid var(--g1)}
+.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:clamp(16px,4vw,56px);padding:clamp(28px,4vw,48px) 0;border-bottom:1px solid var(--g1);position:relative;transition:padding .4s}
+.row::before{content:"";position:absolute;inset:0;background:var(--k1);transform:scaleY(0);transform-origin:bottom;transition:transform .45s cubic-bezier(.2,.7,.2,1);z-index:-1}
+.row:hover::before{transform:scaleY(1)}
+.row:hover{padding-inline:18px}
+.row h3{font-size:clamp(30px,4vw,54px)}
+.row .org{margin-top:10px;color:var(--g3);font-size:15px}
+.row p{color:var(--g4);max-width:52ch}
+.row .yr{align-self:start;justify-self:start}
+@media(max-width:820px){.row{grid-template-columns:1fr}.row:hover{padding-inline:0}}
+.certs{margin-top:clamp(64px,9vw,120px)}
+.certs h3{font-size:clamp(28px,3.4vw,44px);margin-bottom:28px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1px;background:var(--g1);border:1px solid var(--g1)}
+.cgrid div{background:var(--k0);padding:26px 22px 30px}
+.cgrid b{display:block;font:400 21px/1.2 var(--serif)}
+.cgrid span{display:block;margin-top:12px;color:var(--g3);font-size:14px}
+
+/* aptitudes */
+#aptitudes{background:var(--k2);padding-inline:0}
+#aptitudes .wrap{padding-inline:var(--gut)}
+.mq{display:flex;gap:clamp(18px,2.4vw,34px);white-space:nowrap;font:400 clamp(30px,4.4vw,64px)/1.25 var(--serif);width:max-content}
+.mq span::after{content:"";display:inline-block;width:.32em;height:.08em;background:var(--g2);vertical-align:middle;margin-left:clamp(18px,2.4vw,34px)}
+.mq.b{color:var(--g3);font-style:italic;margin-top:10px}
+.rm-list{display:none}
+
+/* contacto */
+#contacto{background:var(--k0)}
+.cmark{width:min(70vw,620px);color:var(--w);margin:0 auto clamp(56px,8vw,96px);display:block;overflow:visible}
+.cgrid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px)}
+.cgrid2 h2{font-size:clamp(46px,7.4vw,112px)}
+.cgrid2 .lead{margin-top:22px;color:var(--g4);max-width:40ch;font-size:17px}
+.mailbox{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.mailbox a{font:400 clamp(20px,2.4vw,30px) var(--serif);text-decoration:none;border-bottom:1px solid var(--g2);overflow-wrap:anywhere}
+.mini{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--g2);background:none;color:var(--g4);font:500 14px var(--sans);cursor:pointer}
+.mini:hover{color:var(--w);border-color:var(--w)}
+.cvcard{display:grid;gap:6px;margin-top:34px;max-width:420px;padding:26px 26px 18px;border:1px solid var(--g2);text-decoration:none;position:relative;overflow:hidden;isolation:isolate;transition:border-color .35s,color .35s}
+.cvcard::before{content:"";position:absolute;inset:0;background:var(--w);transform:scaleY(0);transform-origin:bottom;transition:transform .5s cubic-bezier(.2,.7,.2,1);z-index:-1}
+.cvcard:hover{color:var(--k0);border-color:var(--w)}
+.cvcard:hover::before{transform:scaleY(1)}
+.cvtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.cvtop .ic{width:30px;height:30px}
+.arr{width:38px;height:38px;border:1px solid currentColor;display:grid;place-items:center;font-size:17px;transition:transform .35s}
+.cvcard:hover .arr{transform:translateY(3px)}
+.cvk{font-size:13px;color:var(--g3)}
+.cvcard:hover .cvk{color:#555}
+.cvh{font:400 clamp(24px,2.6vw,32px)/1.1 var(--serif)}
+.cvf{display:flex;justify-content:space-between;margin-top:16px;padding-top:12px;border-top:1px solid var(--g1);font-size:13px;color:var(--g3)}
+.cvcard:hover .cvf{border-color:#ccc;color:#555}
+.cvf b{color:inherit;font-weight:600}
+form{display:grid;gap:18px}
+label{display:grid;gap:8px;font-size:14px;color:var(--g3)}
+input,select,textarea{font:16px/1.5 var(--sans);color:var(--w);background:transparent;border:0;border-bottom:1px solid var(--g2);padding:10px 0;border-radius:0;width:100%}
+select option{background:var(--k1)}
+textarea{min-height:130px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--w)}
+.note{font-size:14px;color:var(--g3);min-height:1.5em}
+@media(max-width:820px){.cgrid2{grid-template-columns:1fr}}
+
+footer{background:var(--k0);border-top:1px solid var(--g1);padding:40px var(--gut) 56px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between;color:var(--g3);font-size:14px}
+footer svg{width:64px;color:var(--w)}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer a{text-decoration:none}
+footer a:hover{color:var(--w)}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<g id="p-il" fill="currentColor"><rect x="68" y="380" width="90" height="558"/><rect x="37" y="373" width="152" height="9" rx="4.5"/><rect x="33" y="937" width="156" height="9" rx="4.5"/></g>
+<g id="p-ir" fill="currentColor"><rect x="1105" y="380" width="90" height="558"/><rect x="1074" y="373" width="152" height="9" rx="4.5"/><rect x="1070" y="937" width="156" height="9" rx="4.5"/></g>
+<g id="p-zt" fill="currentColor"><rect x="281" y="385" width="686" height="33"/><path d="M281 302C281 294 291 294 291 302C292 352 301 383 340 385L340 417C301 419 293 452 291 524C291 532 281 532 281 524Z"/><path d="M955 602L955 315Q955 307 961 307Q967 307 967 315L967 602Z"/><path d="M904 416L967 416L967 602L510 602L518 598Z"/></g>
+<g id="p-zb" fill="currentColor"><path d="M281 699L805 699L797 703L468 860L281 860Z"/><rect x="281" y="858" width="686" height="32"/><path d="M956 755Q956 747 961.5 747Q967 747 967 755L967 973Q967 981 961.5 981Q956 981 955 973L951 945C946 910 935 892 905 890L905 859C942 857 954 842 955 790Z"/></g>
+<rect id="p-bl" x="0" y="598" width="650" height="106" fill="currentColor"/>
+<rect id="p-br" x="640" y="598" width="650" height="106" fill="currentColor"/>
+<g id="logo"><use href="#p-il"/><use href="#p-ir"/><use href="#p-zt"/><use href="#p-zb"/><use href="#p-bl"/><use href="#p-br"/></g>
+</defs>
+</svg>
+
+<header class="head" id="head">
+  <a class="brand" href="#inicio" aria-label="Inicio"><svg viewBox="0 290 1290 700" aria-hidden="true"><use href="#logo"/></svg><span>Juan Ignacio<span>Giorgetti</span></span></a>
+  <button class="pill" id="menu-open" aria-expanded="false" aria-controls="menu"><b aria-hidden="true"></b>Menú</button>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menú">
+  <button class="pill x" id="menu-close"><b aria-hidden="true"></b>Cerrar</button>
+  <nav>
+    <a href="#perfil"><span>Perfil</span></a>
+    <a href="#formacion"><span>Formación</span></a>
+    <a href="#areas"><span>Materias</span></a>
+    <a href="#logros"><span>Reconocimientos</span></a>
+    <a href="#aptitudes"><span>Aptitudes</span></a>
+    <a href="#contacto"><span>Contacto</span></a>
+  </nav>
+  <div class="mfoot"><a href="/Hoja-de-vida-Juan-Ignacio-Giorgetti.pdf" target="_blank" rel="noopener">Hoja de vida (PDF)</a><a href="https://www.linkedin.com/in/juan-ignacio-giorgetti-134926444" target="_blank" rel="noopener">LinkedIn</a><span>giorgettinacho@gmail.com</span></div>
+  <svg class="mmark" viewBox="0 290 1290 700" aria-hidden="true"><use href="#logo"/></svg>
+</div>
+
+<div class="side"><a href="/Hoja-de-vida-Juan-Ignacio-Giorgetti.pdf" target="_blank" rel="noopener">CV</a><a href="https://www.linkedin.com/in/juan-ignacio-giorgetti-134926444" target="_blank" rel="noopener">LinkedIn</a><a href="#contacto">Correo</a></div>
+<div class="prog" aria-hidden="true"><i></i></div>
+
+<main>
+<section id="inicio" aria-label="Inicio">
+  <div class="disc d1" aria-hidden="true"></div>
+  <div class="disc d2" aria-hidden="true"></div>
+  <div class="hero">
+    <div class="hero-in">
+      <p class="k">Estudiante de Abogacía · Universidad de Buenos Aires</p>
+      <h1>Juan Ignacio <em>Giorgetti</em></h1>
+      <p class="roles">Asistente jurídico, pasante legal y paralegal en formación. Contratos, derecho comercial, laboral y administrativo.</p>
+      <div class="ctas"><a class="btn fill" href="#contacto">Escribime</a><a class="btn" href="/Hoja-de-vida-Juan-Ignacio-Giorgetti.pdf" target="_blank" rel="noopener" aria-label="Hoja de vida en PDF"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M14 3v5h5M10 13h6M10 16.5h6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Hoja de vida</a><a class="btn" href="https://www.linkedin.com/in/juan-ignacio-giorgetti-134926444" target="_blank" rel="noopener">LinkedIn</a></div>
+    </div>
+    <svg class="big" viewBox="0 290 1290 700" aria-hidden="true"><use href="#logo"/></svg>
+  </div>
+  <div class="doors" aria-hidden="true">
+    <div class="door l"></div><div class="door r"></div>
+    <div class="mwrap">
+      <svg class="mark" viewBox="0 290 1290 700">
+        <use class="u-bl" href="#p-bl"/><use class="u-br" href="#p-br"/>
+        <use class="u-il" href="#p-il"/><use class="u-zt" href="#p-zt"/>
+        <use class="u-ir" href="#p-ir"/><use class="u-zb" href="#p-zb"/>
+      </svg>
+    </div>
+    <p class="mname">Juan Ignacio Giorgetti</p>
+    <div class="hint"><span>Desplazá para abrir</span><i></i></div>
+  </div>
+  <button class="skip" id="skip">Saltar intro</button>
+</section>
+
+<section id="perfil" class="band">
+  <div class="wrap">
+    <p class="lbl">Perfil</p>
+    <p class="statement" id="statement">Estudio Abogacía en la Universidad de Buenos Aires: curso 3.er año, con el 60 % de la carrera aprobado y promedio 8,41. Busco sumarme a un estudio jurídico o al área legal de una empresa.</p>
+    <div class="pgrid">
+      <div class="photo"><svg viewBox="0 290 1290 700" aria-hidden="true"><use href="#logo"/></svg><span class="tbd">Foto profesional: pendiente</span></div>
+      <dl class="facts">
+        <div><dt>Puesto buscado</dt><dd>Asistente jurídico, pasante legal o paralegal</dd></div>
+        <div><dt>Ámbito</dt><dd>Estudio jurídico o área legal de empresa</dd></div>
+        <div><dt>Fortalezas</dt><dd>Investigación de legislación y jurisprudencia, redacción y revisión de documentos, gestión documental y control de vencimientos</dd></div>
+        <div><dt>Zona</dt><dd>Almirante Brown, Provincia de Buenos Aires</dd></div>
+        <div><dt>Idiomas</dt><dd><span class="tbd">pendiente</span></dd></div>
+        <div><dt>Disponibilidad</dt><dd><span class="tbd">pendiente</span></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="cifras" class="band" aria-label="Cifras">
+  <div class="wrap">
+    <p class="lbl">En números</p>
+    <div class="stats">
+      <div class="stat"><b data-n="60" data-d="0">60<small>%</small></b><span>de la carrera aprobada</span></div>
+      <div class="stat"><b data-n="8.41" data-d="2">8,41</b><span>de promedio general</span></div>
+      <div class="stat"><b data-n="5" data-d="0">5</b><span>materias aprobadas por promoción</span></div>
+      <div class="stat"><b data-n="5" data-d="0">5</b><span>certificaciones completadas en 2023</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"><i></i><svg viewBox="0 290 1290 700"><use href="#logo"/></svg></div>
+
+<section id="formacion" class="band light">
+  <div class="wrap">
+    <p class="lbl">Estudios</p>
+    <h2 class="sec-title">Formación</h2>
+    <div class="edu">
+      <article>
+        <time>mar. 2024 – jul. 2028 (previsto)</time>
+        <div>
+          <h3>Abogacía · Universidad de Buenos Aires</h3>
+          <p>Facultad de Derecho. Cursando 3.er año, con promedio 8,41.</p>
+          <div class="meter" aria-label="60 % de la carrera aprobado"><div class="tr"><i></i></div><div class="tk"><span>Ingreso 2024</span><span>60 % aprobado</span><span>Egreso 2028</span></div></div>
+        </div>
+      </article>
+      <article>
+        <time><span class="tbd">año: pendiente</span></time>
+        <div>
+          <h3>Diplomatura Internacional en Ciencias Políticas</h3>
+          <p>Instituto P.A.F.E. Orientación en políticas públicas y desarrollo social.</p>
+        </div>
+      </article>
+      <article>
+        <time>hasta 2022</time>
+        <div>
+          <h3>Bachiller en Ciencias Sociales</h3>
+          <p>Instituto Siglo XXI.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="areas" class="band">
+  <div class="wrap">
+    <p class="lbl">Materias aprobadas por promoción</p>
+    <div class="slides">
+      <div class="slide"><span class="w">Contratos</span><p class="s"><b>1 / 5</b>Contratos, materia anual</p></div>
+      <div class="slide"><span class="w">Comercial</span><p class="s"><b>2 / 5</b>Elementos del Derecho Comercial</p></div>
+      <div class="slide"><span class="w">Laboral</span><p class="s"><b>3 / 5</b>Derecho del Trabajo y la Seguridad Social</p></div>
+      <div class="slide"><span class="w long">Administrativo</span><p class="s"><b>4 / 5</b>Derecho Administrativo</p></div>
+      <div class="slide"><span class="w">Procesal</span><p class="s"><b>5 / 5</b>Derecho Procesal Civil y Comercial</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="logros" class="band">
+  <div class="wrap">
+    <p class="lbl">Reconocimientos</p>
+    <div class="rows">
+      <article class="row">
+        <div><h3>Delegado Premiado</h3><p class="org">Modelos de Naciones Unidas</p></div>
+        <p>Integré delegaciones distinguidas representando a distintos países: investigación de la posición de cada Estado, argumentación formal y negociación de consensos con otras delegaciones.</p>
+        <span class="tbd yr">año: pendiente</span>
+      </article>
+      <article class="row">
+        <div><h3>Redacción reconocida</h3><p class="org">Competencias de coherencia y redacción · Banco Itaú</p></div>
+        <p>Textos evaluados por jurados profesionales según originalidad, estilo, estructura y cumplimiento de consignas.</p>
+        <span class="tbd yr">año: pendiente</span>
+      </article>
+    </div>
+    <div class="certs">
+      <h3>Certificaciones 2023</h3>
+      <div class="cgrid">
+        <div><b>Derechos Humanos y Migración</b><span>Organización Internacional para las Migraciones (OIM)</span></div>
+        <div><b>Ciberseguridad y Cibercrimen</b><span>Secretaría de Innovación Pública</span></div>
+        <div><b>Gobierno Abierto y Perspectiva de Género</b><span>Secretaría de Innovación Pública</span></div>
+        <div><b>Manejo de Bases de Datos</b><span>Secretaría de Innovación Pública</span></div>
+        <div><b>Herramientas Digitales: Cloud Computing y Office</b><span>Google</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="aptitudes" class="band" aria-label="Aptitudes">
+  <div class="wrap"><p class="lbl">Aptitudes</p></div>
+  <div class="mq a" id="mq-a"></div>
+  <div class="mq b" id="mq-b"></div>
+</section>
+
+<section id="contacto" class="band">
+  <div class="wrap">
+    <svg class="cmark" viewBox="0 290 1290 700" aria-hidden="true">
+      <use class="c-bl" href="#p-bl"/><use class="c-br" href="#p-br"/>
+      <use class="c-il" href="#p-il"/><use class="c-zt" href="#p-zt"/>
+      <use class="c-ir" href="#p-ir"/><use class="c-zb" href="#p-zb"/>
+    </svg>
+    <div class="cgrid2">
+      <div>
+        <p class="lbl">Contacto</p>
+        <h2>Escribime</h2>
+        <p class="lead">Para una pasantía, una búsqueda en un estudio o un área legal, o cualquier consulta sobre mi perfil.</p>
+        <div class="mailbox"><a id="mail-link" href="mailto:giorgettinacho@gmail.com">giorgettinacho@gmail.com</a><button class="mini" id="copy" type="button">Copiar</button></div>
+        <a class="cvcard" href="/Hoja-de-vida-Juan-Ignacio-Giorgetti.pdf" target="_blank" rel="noopener">
+          <span class="cvtop"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M14 3v5h5M10 13h6M10 16.5h6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="arr" aria-hidden="true">↓</span></span>
+          <span class="cvk">Hoja de vida</span>
+          <span class="cvh">Descargar PDF</span>
+          <span class="cvf"><span>1 página · apta ATS</span><b>.pdf</b></span>
+        </a>
+        <div class="ctas"><a class="btn" href="https://www.linkedin.com/in/juan-ignacio-giorgetti-134926444" target="_blank" rel="noopener">Ver LinkedIn</a></div>
+      </div>
+      <form id="cform" novalidate>
+        <label for="c-nombre">Tu nombre<input id="c-nombre" name="nombre" autocomplete="name" required></label>
+        <label for="c-motivo">Motivo<select id="c-motivo" name="motivo"><option>Pasantía</option><option>Búsqueda laboral</option><option>Consulta sobre el perfil</option><option>Otro</option></select></label>
+        <label for="c-msg">Mensaje<textarea id="c-msg" name="mensaje" required></textarea></label>
+        <div><button class="btn fill" type="submit">Abrir mi correo con el mensaje</button></div>
+        <p class="note" id="cnote" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <svg viewBox="0 290 1290 700" aria-hidden="true"><use href="#logo"/></svg>
+    <span>Juan Ignacio Giorgetti · Estudiante de Abogacía, UBA</span>
+    <nav><a href="/Hoja-de-vida-Juan-Ignacio-Giorgetti.pdf" target="_blank" rel="noopener">CV</a><a href="https://www.linkedin.com/in/juan-ignacio-giorgetti-134926444" target="_blank" rel="noopener">LinkedIn</a><a href="#contacto">Correo</a><a href="#inicio">Volver arriba</a></nav>
+    <span>Prototipo · los datos marcados como pendientes se completan con él</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+const root = document.documentElement;
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const MAIL = 'giorgettinacho@gmail.com';
+
+/* aptitudes */
+const skills = ['Investigación jurídica','Legislación y jurisprudencia','Redacción formal','Revisión de documentos','Gestión documental','Trámites y vencimientos','Análisis y síntesis','Confidencialidad'];
+const skills2 = ['Atención al detalle','Organización','Negociación','Oratoria','Trabajo en equipo','Paquete Office','Bases de datos','Cloud Computing'];
+const fill = (el, arr) => { el.innerHTML = arr.map(s => `<span>${s}</span>`).join('') + `<span aria-hidden="true" class="dup">${arr.join('</span><span aria-hidden="true" class="dup">')}</span>`; };
+fill($('#mq-a'), skills); fill($('#mq-b'), skills2);
+
+/* copy + form */
+$('#copy').addEventListener('click', async e => {
+  try { await navigator.clipboard.writeText(MAIL); e.target.textContent = 'Copiado'; }
+  catch { const r = document.createRange(); r.selectNodeContents($('#mail-link')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); e.target.textContent = 'Seleccionado'; }
+  setTimeout(() => e.target.textContent = 'Copiar', 2200);
+});
+$('#cform').addEventListener('submit', e => {
+  e.preventDefault();
+  const n = $('#c-nombre').value.trim(), m = $('#c-msg').value.trim(), mo = $('#c-motivo').value;
+  if (!n || !m) { $('#cnote').textContent = 'Completá tu nombre y el mensaje.'; return; }
+  const href = `mailto:${MAIL}?subject=${encodeURIComponent(mo + ' · ' + n)}&body=${encodeURIComponent(m + '\n\n— ' + n)}`;
+  $('#mail-link').href = href;
+  try { window.location.href = href; } catch {}
+  $('#cnote').textContent = `Se intentó abrir tu programa de correo. Si no se abrió, escribí directo a ${MAIL}.`;
+});
+
+/* menu */
+const menu = $('#menu'), openBtn = $('#menu-open');
+let lenis = null;
+const go = id => { const t = document.querySelector(id); if (!t) return; if (lenis) lenis.scrollTo(t, { offset: id === '#inicio' ? 0 : -10 }); else t.scrollIntoView(); };
+const closeMenu = () => { menu.classList.remove('open'); openBtn.setAttribute('aria-expanded', 'false'); lenis && lenis.start(); openBtn.focus(); };
+openBtn.addEventListener('click', () => {
+  menu.classList.add('open'); openBtn.setAttribute('aria-expanded', 'true'); lenis && lenis.stop();
+  if (window.gsap && root.classList.contains('motion')) gsap.fromTo('.menu nav a span', { yPercent: 110 }, { yPercent: 0, duration: .9, ease: 'expo.out', stagger: .05 });
+  $('#menu-close').focus();
+});
+$('#menu-close').addEventListener('click', closeMenu);
+addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('open')) closeMenu(); });
+$$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault(); const id = a.getAttribute('href');
+  if (menu.classList.contains('open')) { menu.classList.remove('open'); openBtn.setAttribute('aria-expanded', 'false'); lenis && lenis.start(); }
+  go(id);
+}));
+
+const motion = root.classList.contains('motion') && window.gsap && window.ScrollTrigger;
+if (!motion) {
+  root.classList.remove('motion');
+  $('#skip').hidden = true;
+} else {
+  gsap.registerPlugin(ScrollTrigger);
+  if (window.Lenis) {
+    lenis = new Lenis({ lerp: 0.09, smoothWheel: true });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(t => lenis.raf(t * 1000));
+    gsap.ticker.lagSmoothing(0);
+  }
+
+  /* entrada del logo */
+  const ease = 'expo.out';
+  gsap.timeline({ delay: .15 })
+    .from('.u-bl', { scaleX: 0, transformOrigin: '100% 50%', duration: 1.4, ease }, 0)
+    .from('.u-br', { scaleX: 0, transformOrigin: '0% 50%', duration: 1.4, ease }, 0)
+    .from(['.u-il', '.u-ir'], { scaleY: 0, transformOrigin: '50% 50%', duration: 1.3, ease, stagger: .08 }, .35)
+    .from('.u-zt', { y: -90, opacity: 0, duration: 1.3, ease }, .55)
+    .from('.u-zb', { y: 90, opacity: 0, duration: 1.3, ease }, .55)
+    .from('.mname', { opacity: 0, y: 14, duration: 1, ease: 'power3.out' }, 1.1)
+    .from('.hint', { opacity: 0, duration: 1 }, 1.4);
+
+  /* apertura con scroll: las letras se abren hacia los costados */
+  const mark = $('.mark');
+  const shift = (edge, side) => () => {
+    const w = mark.getBoundingClientRect().width || 1;
+    const half = (innerWidth / 2) * (1290 / w);
+    return side < 0 ? -(edge - (645 - half)) - 80 : (645 + half - edge) + 80;
+  };
+  const open = gsap.timeline({
+    defaults: { ease: 'power2.inOut', duration: 1 },
+    scrollTrigger: { trigger: '#inicio', start: 'top top', end: '+=150%', scrub: 1, pin: true, anticipatePin: 1, invalidateOnRefresh: true }
+  });
+  open.to('.hint, .mname, .skip', { opacity: 0, duration: .2, ease: 'none' }, 0)
+    .to(mark, { scale: 1.06, duration: .3 }, 0)
+    .to('.door.l', { xPercent: -101 }, .25)
+    .to('.door.r', { xPercent: 101 }, .25)
+    .to('.u-il', { x: shift(189, -1), duration: .85 }, .25)
+    .to('.u-ir', { x: shift(1070, 1), duration: .85 }, .25)
+    .to('.u-zt', { x: shift(967, -1) }, .3)
+    .to('.u-zb', { x: shift(281, 1) }, .3)
+    .to('.u-bl', { x: shift(650, -1) }, .35)
+    .to('.u-br', { x: shift(640, 1) }, .35)
+    .fromTo('.hero-in > *', { y: 50, opacity: 0 }, { y: 0, opacity: 1, stagger: .06, duration: .5, ease: 'power3.out' }, .75)
+    .fromTo('.hero .big', { opacity: 0, scale: .9 }, { opacity: 1, scale: 1, duration: .6 }, .7)
+    .to('#head', { autoAlpha: 1, duration: .2 }, 1.1);
+  $('#skip').addEventListener('click', () => { const st = open.scrollTrigger; lenis ? lenis.scrollTo(st.end + 2) : scrollTo(0, st.end + 2); });
+
+  /* discos y progreso */
+  gsap.to('.d1', { rotate: 300, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 1 } });
+  gsap.to('.d2', { rotate: -240, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: 1 } });
+  gsap.to('.prog i', { scaleY: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: .3 } });
+
+  /* perfil: palabra por palabra */
+  const st = $('#statement');
+  st.innerHTML = st.textContent.split(' ').map(w => `<span class="wd">${w}</span>`).join(' ');
+  gsap.fromTo('#statement .wd', { opacity: .22 }, { opacity: 1, stagger: .1, ease: 'none', scrollTrigger: { trigger: st, start: 'top 82%', end: 'bottom 50%', scrub: true } });
+  gsap.from('.photo', { clipPath: 'inset(100% 0 0 0)', duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: '.photo', start: 'top 85%' } });
+  gsap.from('.photo svg', { scale: 1.25, duration: 1.8, ease: 'expo.out', scrollTrigger: { trigger: '.photo', start: 'top 85%' } });
+  gsap.from('.facts div', { y: 24, opacity: 0, stagger: .07, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: '.facts', start: 'top 85%' } });
+
+  /* cifras */
+  $$('.stat b').forEach(b => {
+    const n = +b.dataset.n, d = +b.dataset.d, suf = b.querySelector('small') ? b.querySelector('small').outerHTML : '';
+    const o = { v: 0 };
+    ScrollTrigger.create({ trigger: b, start: 'top 88%', once: true, onEnter: () => gsap.to(o, { v: n, duration: 1.8, ease: 'power3.out', onUpdate: () => { b.innerHTML = o.v.toFixed(d).replace('.', ',') + suf; } }) });
+  });
+  gsap.from('.stat', { y: 40, opacity: 0, stagger: .08, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: '.stats', start: 'top 88%' } });
+
+  /* línea con monograma */
+  $$('.rule').forEach(r => {
+    gsap.from(r.querySelector('i'), { scaleX: 0, ease: 'none', scrollTrigger: { trigger: r, start: 'top 95%', end: 'top 45%', scrub: true } });
+    gsap.from(r.querySelector('svg'), { rotate: -90, opacity: 0, ease: 'none', scrollTrigger: { trigger: r, start: 'top 95%', end: 'top 55%', scrub: true } });
+  });
+
+  /* formación */
+  gsap.from('.meter .tr i', { scaleX: 0, duration: 1.6, ease: 'expo.out', scrollTrigger: { trigger: '.meter', start: 'top 88%' } });
+  gsap.from('.edu article', { y: 40, opacity: 0, stagger: .1, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: '.edu', start: 'top 85%' } });
+  gsap.from('#formacion .sec-title', { yPercent: 30, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '#formacion', start: 'top 75%' } });
+
+  /* materias: una palabra gigante a la vez */
+  const areas = $('#areas'); areas.classList.add('pinmode');
+  const slides = $$('.slide');
+  gsap.set(slides.slice(1), { yPercent: 60, opacity: 0 });
+  const at = gsap.timeline({ scrollTrigger: { trigger: areas, start: 'top top', end: '+=' + (slides.length * 70) + '%', scrub: 1, pin: true, anticipatePin: 1 } });
+  slides.forEach((s, i) => { if (!i) return;
+    at.to(slides[i - 1], { yPercent: -60, opacity: 0, duration: 1, ease: 'power2.in' })
+      .to(s, { yPercent: 0, opacity: 1, duration: 1, ease: 'power2.out' }, '<.35');
+  });
+  at.to({}, { duration: .5 });
+
+  /* reconocimientos */
+  gsap.from('.row', { y: 50, opacity: 0, stagger: .12, duration: 1.1, ease: 'power3.out', scrollTrigger: { trigger: '.rows', start: 'top 85%' } });
+  gsap.from('.cgrid div', { y: 30, opacity: 0, stagger: .06, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: '.cgrid', start: 'top 88%' } });
+
+  /* aptitudes: cintas que se mueven con el scroll */
+  gsap.fromTo('#mq-a', { xPercent: 0 }, { xPercent: -35, ease: 'none', scrollTrigger: { trigger: '#aptitudes', start: 'top bottom', end: 'bottom top', scrub: .6 } });
+  gsap.fromTo('#mq-b', { xPercent: -35 }, { xPercent: 0, ease: 'none', scrollTrigger: { trigger: '#aptitudes', start: 'top bottom', end: 'bottom top', scrub: .6 } });
+
+  /* contacto: el monograma se vuelve a cerrar */
+  const ct = gsap.timeline({ defaults: { ease: 'power2.out' }, scrollTrigger: { trigger: '.cmark', start: 'top 95%', end: 'top 35%', scrub: 1 } });
+  ct.from('.c-il', { x: -700, opacity: 0 }, 0).from('.c-ir', { x: 700, opacity: 0 }, 0)
+    .from('.c-zt', { x: -500, opacity: 0 }, .1).from('.c-zb', { x: 500, opacity: 0 }, .1)
+    .from('.c-bl', { scaleX: 0, transformOrigin: '0% 50%' }, .2).from('.c-br', { scaleX: 0, transformOrigin: '100% 50%' }, .2);
+  gsap.from('.cgrid2 h2', { yPercent: 40, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '.cgrid2', start: 'top 85%' } });
+
+  addEventListener('load', () => ScrollTrigger.refresh());
+  document.fonts && document.fonts.ready.then(() => ScrollTrigger.refresh());
+}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
